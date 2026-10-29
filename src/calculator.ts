@@ -156,7 +156,7 @@ export async function calculator(
 						: {
 								text: '©️ Rahuletto. npm i simply-djs',
 								iconURL: 'https://i.imgur.com/XFUIwPh.png'
-						  }
+							}
 				)
 				.setDescription(
 					'```js\n0\n// Result: 0\n```' +
@@ -323,7 +323,7 @@ export async function calculator(
 			}
 
 			// Regex for calculation to avoid any malicious code injection at eval()
-			const evalRegex = /^[0-9π\+\%\^\-*\/\.\(\)]*$/;
+			const evalRegex = /^[0-9π+%^\-*/.()]*$/;
 			function mathEval(input: string, result = false) {
 				try {
 					const matched = evalRegex.exec(input);

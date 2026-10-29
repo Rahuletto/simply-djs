@@ -14,7 +14,7 @@ if (+process.version.slice(1, 3) - 0 < 16)
 
 try {
 	require('discord.js');
-} catch (e) {
+} catch {
 	// Emit a warning if there is no discord.js
 	process.emitWarning(
 		new SimplyError({
@@ -25,12 +25,14 @@ try {
 	);
 }
 
-const { version: discordJSVersion } = require(require('path').join(
-	require.resolve('discord.js'),
-	'..',
-	'..',
-	'package.json'
-));
+const { version: discordJSVersion } = require(
+	require('path').join(
+		require.resolve('discord.js'),
+		'..',
+		'..',
+		'package.json'
+	)
+);
 
 // Get Discord.JS version using their package.json
 

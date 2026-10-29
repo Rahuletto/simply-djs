@@ -53,6 +53,17 @@ Click **Make a contribution** at the README.md file to make small/big changes su
 
 4. Create a working branch and start with your changes!
 
+### Linting and formatting
+
+After `npm install`, the following scripts are available from the project root:
+
+- `npm run lint` — run Oxlint (`correctness` as errors, `suspicious` as warnings).
+- `npm run lint:fix` — apply Oxlint's safe auto-fixes.
+- `npm run format` — format files with Oxfmt.
+- `npm run format:check` — check formatting without writing files.
+
+Oxfmt is configured to mirror the existing `.prettierrc.json` settings. The Prettier config and the Prettier-based Husky pre-commit hook are intentionally kept in place.
+
 ### Commit your update
 
 Commit the changes once you are happy with them. See [Atom's contributing guide](https://github.com/atom/atom/blob/master/CONTRIBUTING.md#git-commit-messages) to know how to use emoji for commit messages.

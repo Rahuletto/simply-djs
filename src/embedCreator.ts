@@ -170,7 +170,7 @@ export async function embedCreator(
 						: {
 								text: '©️ Rahuletto. npm i simply-djs',
 								iconURL: 'https://i.imgur.com/XFUIwPh.png'
-						  }
+							}
 				);
 
 			if (options?.embed?.author) embed.setAuthor(options.embed?.author);
@@ -217,7 +217,7 @@ export async function embedCreator(
 						: {
 								text: '©️ Rahuletto. npm i simply-djs',
 								iconURL: 'https://i.imgur.com/XFUIwPh.png'
-						  }
+							}
 				)
 				.setColor(toRgb('#2F3136'));
 
@@ -513,7 +513,7 @@ export async function embedCreator(
 											messageCollect.on('collect', async (m: Message) => {
 												const isthumb =
 													m.content.match(
-														/(http[s]*:\/\/)([a-z\-_0-9\/.]+)\.([a-z.]{2,3})\/([a-z0-9\-_\/._~:?#\[\]@!$&'()*+,;=%]*)([a-z0-9]+\.)(jpg|jpeg|png)/i
+														/(http[s]*:\/\/)([a-z\-_0-9/.]+)\.([a-z.]{2,3})\/([a-z0-9\-_/._~:?#[\]@!$&'()*+,;=%]*)([a-z0-9]+\.)(jpg|jpeg|png)/i
 													) != null ||
 													m.attachments.first()?.url ||
 													null;
@@ -676,7 +676,7 @@ export async function embedCreator(
 								messageCollect.on('collect', async (m: Message) => {
 									const isthumb =
 										m.content.match(
-											/(http[s]*:\/\/)([a-z\-_0-9\/.]+)\.([a-z.]{2,3})\/([a-z0-9\-_\/._~:?#\[\]@!$&'()*+,;=%]*)([a-z0-9]+\.)(jpg|jpeg|png)/i
+											/(http[s]*:\/\/)([a-z\-_0-9/.]+)\.([a-z.]{2,3})\/([a-z0-9\-_/._~:?#[\]@!$&'()*+,;=%]*)([a-z0-9]+\.)(jpg|jpeg|png)/i
 										) != null ||
 										m.attachments.first()?.url ||
 										null;
@@ -895,7 +895,7 @@ export async function embedCreator(
 								messageCollect.on('collect', async (m: Message) => {
 									const isthumb =
 										m.content.match(
-											/(http[s]*:\/\/)([a-z\-_0-9\/.]+)\.([a-z.]{2,3})\/([a-z0-9\-_\/._~:?#\[\]@!$&'()*+,;=%]*)([a-z0-9]+\.)(jpg|jpeg|png)/i
+											/(http[s]*:\/\/)([a-z\-_0-9/.]+)\.([a-z.]{2,3})\/([a-z0-9\-_/._~:?#[\]@!$&'()*+,;=%]*)([a-z0-9]+\.)(jpg|jpeg|png)/i
 										) != null ||
 										m.attachments.first()?.url ||
 										null;
@@ -1135,7 +1135,7 @@ export async function embedCreator(
 											messageCollect.on('collect', async (m: Message) => {
 												const isthumb =
 													m.content.match(
-														/(http[s]*:\/\/)([a-z\-_0-9\/.]+)\.([a-z.]{2,3})\/([a-z0-9\-_\/._~:?#\[\]@!$&'()*+,;=%]*)([a-z0-9]+\.)(jpg|jpeg|png)/i
+														/(http[s]*:\/\/)([a-z\-_0-9/.]+)\.([a-z.]{2,3})\/([a-z0-9\-_/._~:?#[\]@!$&'()*+,;=%]*)([a-z0-9]+\.)(jpg|jpeg|png)/i
 													) != null ||
 													m.attachments.first()?.url ||
 													null;
