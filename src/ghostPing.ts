@@ -41,7 +41,7 @@ export async function ghostPing(
 	message: Message,
 	options: ghostOptions = { strict: false }
 ): Promise<User> {
-	return new Promise(async (resolve) => {
+	return new Promise((resolve) => {
 		message
 			.fetch(true)
 			.then((m) => {
@@ -109,7 +109,7 @@ export async function ghostPing(
 								: {
 										text: '©️ Rahuletto. npm i simply-djs',
 										iconURL: 'https://i.imgur.com/XFUIwPh.png'
-								  }
+									}
 						)
 						.setTimestamp();
 

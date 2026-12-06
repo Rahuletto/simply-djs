@@ -7,7 +7,11 @@
     "test": "node test",
     "git": "sh ./gitpush.sh",
     "beta": "npm publish --tag beta",
-    "prepare": "husky install"
+    "prepare": "husky install",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
   },
   "keywords": [
     "discord",
@@ -113,6 +117,8 @@
     "discord.js": "^14.11.0",
     "husky": "^8.0.3",
     "openai": "^3.3.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "pretty-quick": "^3.1.3",
     "typescript": "^5.1.6"
   },
